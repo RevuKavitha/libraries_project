@@ -1,0 +1,20 @@
+# Node / Next
+node_modules/
+.next/
+out/
+
+# Env
+.env
+.env.local
+
+# Python legacy
+__pycache__/
+.pycache/
+*.pyc
+.venv/
+
+# Notebook
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
